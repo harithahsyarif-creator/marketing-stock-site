@@ -21,4 +21,14 @@ section h2{font-size:2rem;margin:0 0 8px}
 .funnel li{display:flex;justify-content:space-between;gap:12px;padding:14px 20px;border-radius:10px;background:linear-gradient(90deg,var(--accent2),#1e3a8a);color:#fff}
 .funnel li:nth-child(2){width:92%}.funnel li:nth-child(3){width:84%}.funnel li:nth-child(4){width:76%}
 .funnel span{opacity:.85}
+.stocks{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:18px;margin-bottom:22px}
+@media(max-width:760px){.stocks{grid-template-columns:1fr}}
+.watchlist{display:grid;gap:10px;align-content:start}
+.stock{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid #222c4d;border-radius:12px;padding:14px 16px;cursor:pointer;color:inherit;font:inherit;text-align:left;width:100%}
+.stock:hover,.stock.active{border-color:var(--accent2)}
+.stock b{display:block}.stock small{color:var(--muted)}
+.price{text-align:right;font-variant-numeric:tabular-nums}
+.up{color:var(--accent)}.dn{color:var(--down)}
+.chart-card svg{width:100%;height:auto;display:block;margin:10px 0}
+.link-card{border-left:4px solid var(--accent)}
 footer{text-align:center;padding:30px 5vw;color:var(--muted);border-top:1px solid #222c4d}

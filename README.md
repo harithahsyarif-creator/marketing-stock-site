@@ -5,7 +5,10 @@ A small static website about **marketing** and **stocks**, built step by step. E
 ## Progress
 - [x] Step 1: scaffold, nav, hero, base styles
 - [x] Step 2: marketing section (concepts + funnel)
-- [ ] Step 3: stock dashboard (sample data)
+- [x] Step 3: stock dashboard (sample data, SVG charts)
 - [ ] Step 4: GitHub Pages
 
-> Educational demo only. Not financial advice.
+## Run locally
+Open `index.html` in a browser. No build step needed.
+
+> Stock prices are generated sample data, not live. Educational demo only, not financial advice.
