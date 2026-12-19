@@ -9,7 +9,8 @@ A small static website about **marketing** and **stocks**, built step by step. E
 - [x] Step 2: marketing section (concepts + funnel)
 - [x] Step 3: stock dashboard (sample data, SVG charts)
 - [x] Step 4: GitHub Pages
-- [ ] Next ideas: live stock prices via an API, marketing quiz, blog posts
+- [x] Step 5: interactive marketing and stocks quiz
+- [ ] Next ideas: live stock prices via an API, blog posts, newsletter signup
 
 ## Run locally
 Open `index.html` in a browser. No build step needed.
