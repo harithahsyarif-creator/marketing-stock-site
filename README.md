@@ -4,7 +4,7 @@ A small static website about **marketing** and **stocks**, built step by step. E
 
 ## Progress
 - [x] Step 1: scaffold, nav, hero, base styles
-- [ ] Step 2: marketing section
+- [x] Step 2: marketing section (concepts + funnel)
 - [ ] Step 3: stock dashboard (sample data)
 - [ ] Step 4: GitHub Pages
 
